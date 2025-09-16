@@ -1,5 +1,5 @@
 
-# API
+
 
 ### astar.new_map_id()
 
